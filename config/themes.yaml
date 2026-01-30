@@ -1,0 +1,19 @@
+default_theme: cyber
+
+themes:
+  cyber:
+    primary: "#00FFFF"
+    secondary: "#FF00FF"
+    accent: "#00FF66"
+  ocean:
+    primary: "#0077B6"
+    secondary: "#00B4D8"
+    accent: "#90E0EF"
+  ember:
+    primary: "#FF6B35"
+    secondary: "#F7C59F"
+    accent: "#EFEFD0"
+  mono:
+    primary: "#CCCCCC"
+    secondary: "#888888"
+    accent: "#FFFFFF"

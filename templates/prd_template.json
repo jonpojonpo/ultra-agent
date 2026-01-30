@@ -1,0 +1,42 @@
+{
+  "project": "My Project",
+  "description": "A brief description of the project and its goals",
+  "stories": [
+    {
+      "id": "STORY-001",
+      "title": "Project setup",
+      "description": "Initialize the project with the proper directory structure, dependencies, and configuration files.",
+      "acceptance_criteria": [
+        "Project structure matches specification",
+        "All dependencies are installable",
+        "Basic configuration files are in place"
+      ],
+      "passes": false,
+      "priority": 1
+    },
+    {
+      "id": "STORY-002",
+      "title": "Core feature implementation",
+      "description": "Implement the main feature of the application.",
+      "acceptance_criteria": [
+        "Feature works as specified",
+        "Unit tests pass",
+        "No regressions in existing functionality"
+      ],
+      "passes": false,
+      "priority": 2
+    },
+    {
+      "id": "STORY-003",
+      "title": "Error handling and edge cases",
+      "description": "Add proper error handling and handle edge cases throughout the application.",
+      "acceptance_criteria": [
+        "All error paths have appropriate handling",
+        "Edge cases are covered with tests",
+        "User-facing error messages are clear"
+      ],
+      "passes": false,
+      "priority": 3
+    }
+  ]
+}
